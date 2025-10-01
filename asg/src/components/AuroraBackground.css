@@ -1,0 +1,79 @@
+/* Aurora Background Styles */
+.aurora-background {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(circle at 20% 20%, rgba(65, 255, 206, 0.22), transparent 55%),
+              radial-gradient(circle at 80% 30%, rgba(114, 137, 255, 0.18), transparent 60%),
+              radial-gradient(circle at 50% 80%, rgba(255, 119, 255, 0.16), transparent 55%);
+  filter: saturate(120%);
+}
+
+.aurora-layer {
+  position: absolute;
+  width: 120%;
+  height: 120%;
+  top: -10%;
+  left: -10%;
+  background: radial-gradient(55% 60% at 50% 50%, rgba(88, 255, 199, 0.35), transparent 70%),
+              radial-gradient(45% 50% at 30% 30%, rgba(76, 108, 255, 0.25), transparent 70%),
+              radial-gradient(55% 60% at 70% 60%, rgba(255, 120, 255, 0.22), transparent 70%);
+  mix-blend-mode: screen;
+  animation: auroraShift 18s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+
+.layer-1 {
+  animation-duration: 22s;
+  animation-delay: -4s;
+}
+
+.layer-2 {
+  transform: rotate(8deg) scale(1.05);
+  animation-duration: 28s;
+  animation-delay: -10s;
+}
+
+.layer-3 {
+  transform: rotate(-6deg) scale(1.08);
+  animation-duration: 32s;
+  animation-delay: -16s;
+}
+
+.aurora-noise {
+  position: absolute;
+  inset: 0;
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" preserveAspectRatio="none"%3E%3Cfilter id="n" x="0" y="0" width="1" height="1"%3E%3CfeTurbulence baseFrequency="0.6" numOctaves="2" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="120" height="120" filter="url(%23n)" opacity="0.12"/%3E%3C/svg%3E');
+  opacity: 0.35;
+  mix-blend-mode: screen;
+  animation: noiseDrift 6s steps(3) infinite;
+}
+
+@keyframes auroraShift {
+  0% {
+    transform: translate3d(-4%, -6%, 0) scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate3d(4%, 6%, 0) scale(1.05);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(-6%, 4%, 0) scale(1.08);
+    opacity: 0.7;
+  }
+}
+
+@keyframes noiseDrift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-2%, 1%, 0);
+  }
+  100% {
+    transform: translate3d(0, -1%, 0);
+  }
+}

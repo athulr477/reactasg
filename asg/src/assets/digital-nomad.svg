@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Digital nomad working on a laptop</title>
+  <desc id="desc">Stylised illustration of a person sitting on a bean bag with a laptop and tropical elements.</desc>
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b35" />
+      <stop offset="50%" stop-color="#ff9500" />
+      <stop offset="100%" stop-color="#ffd23f" />
+    </linearGradient>
+    <linearGradient id="seaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0a192f" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="60" fill="url(#bgGradient)" />
+  <path d="M60 360 Q110 300 220 310 Q330 320 410 275 Q470 245 490 285 Q505 320 485 360 Q430 470 320 490 Q260 500 200 480 Q120 450 70 410 Q40 385 60 360 Z" fill="url(#seaGradient)" />
+  <ellipse cx="360" cy="220" rx="42" ry="110" transform="rotate(-15 360 220)" fill="#ffe066" opacity="0.6" />
+  <g transform="translate(120 220)">
+    <path d="M45 140 q-30 -30 -10 -70 q15 -30 55 -60 q30 -20 60 -15 q40 6 60 40 q18 30 -5 60 q-20 27 -55 45 q-25 12 -50 14 q-28 3 -53 -14 Z" fill="#181818" opacity="0.55" />
+    <ellipse cx="96" cy="178" rx="72" ry="24" fill="#000" opacity="0.25" />
+    <path d="M48 76 q-12 -32 12 -52 q22 -18 54 -10 q32 8 44 34 q8 20 0 42 l-32 84 q-6 18 -22 18 q-14 0 -22 -14 Z" fill="#ffd23f" />
+    <path d="M142 60 q18 10 26 32 q6 18 -8 36 l-48 62 q-10 14 -28 10 q-15 -4 -20 -19 l20 -63 q6 -20 24 -32 q20 -14 34 -9 Z" fill="#ff6b35" />
+    <path d="M80 48 q0 -26 22 -36 q20 -8 38 2 q18 10 18 34 q0 22 -18 34 q-18 12 -38 2 q-22 -10 -22 -36 Z" fill="#ffc07f" />
+    <path d="M74 98 q28 -10 56 -8 q30 2 52 18 q24 18 24 44 q0 16 -10 28 q-10 12 -26 12 h-92 q-14 0 -24 -10 q-10 -10 -10 -26 q0 -42 30 -58 Z" fill="#0a0a0a" />
+    <path d="M70 126 q36 -12 90 -10 q24 2 36 4 q6 0 6 8 l2 26 q0 18 -16 18 H84 q-16 0 -22 -10 q-6 -8 -4 -18 l6 -16 q2 -4 6 -6 Z" fill="#1c1c1c" />
+    <path d="M68 136 h106 q8 0 12 6 l30 44 q4 6 0 12 q-4 6 -10 6 H92 q-18 0 -28 -12 l-20 -24 q-6 -8 0 -16 q6 -8 16 -8 Z" fill="#f2f4f8" />
+    <path d="M130 32 q6 -22 -10 -36 q-8 -6 -16 -6 q-12 0 -20 8 q-8 8 -8 20 v32 q0 12 8 20 q6 6 16 6 q10 0 16 -6 q8 -6 12 -22 Z" fill="#212121" />
+    <rect x="90" y="142" width="74" height="46" rx="8" fill="#101820" />
+    <rect x="96" y="148" width="62" height="34" rx="4" fill="#1f2a38" />
+    <rect x="102" y="200" width="32" height="18" rx="6" fill="#212121" />
+  </g>
+  <g transform="translate(360 120)">
+    <path d="M0 120 q-10 -60 30 -110 q18 -20 34 0 q42 52 32 120 q-6 40 -30 40 q-18 0 -34 -20 q-20 -24 -32 -30 Z" fill="#14532d" />
+    <path d="M22 86 q-2 -34 14 -60 q12 -22 26 0 q24 36 18 78 q-4 26 -18 26 q-10 0 -20 -12 q-14 -16 -20 -20 Z" fill="#1a7f3c" />
+  </g>
+</svg>

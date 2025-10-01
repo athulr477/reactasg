@@ -1,0 +1,53 @@
+/* Loading Spinner Styles */
+.spinner {
+  display: inline-block;
+  position: relative;
+}
+
+.spinner-circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  animation: spin 1s linear infinite;
+}
+
+/* Spinner Sizes */
+.spinner-small {
+  width: 20px;
+  height: 20px;
+}
+
+.spinner-medium {
+  width: 32px;
+  height: 32px;
+}
+
+.spinner-large {
+  width: 48px;
+  height: 48px;
+}
+
+/* Spinner Colors */
+.spinner-primary {
+  color: var(--primary-color);
+}
+
+.spinner-secondary {
+  color: var(--text-secondary);
+}
+
+.spinner-white {
+  color: white;
+}
+
+/* Animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
